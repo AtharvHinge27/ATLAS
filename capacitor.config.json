@@ -1,0 +1,14 @@
+{
+  "appId": "com.atlas.lifeos",
+  "appName": "ATLAS",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "CapacitorSQLite": {
+      "iosDatabaseLocation": "Library/CapacitorDatabase",
+      "androidIsEncryption": false
+    }
+  }
+}
